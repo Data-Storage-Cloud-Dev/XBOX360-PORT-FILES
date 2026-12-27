@@ -1,0 +1,9 @@
+# Block any copyrighted game files or dumps
+*.iso
+*.xex
+*.xcp
+*.zar
+*.bin
+*.img
+iso/
+extracted/
